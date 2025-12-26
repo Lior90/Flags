@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>משחק הדגלים</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="bg-flags" class="bg-flags"></div>
+    <div class="game-container">
+        <header>
+            <h1>ניחוש דגלים</h1>
+            <div class="score-board">
+                <span>ניקוד: <span id="score">0</span></span>
+            </div>
+        </header>
+
+        <main>
+            <div class="question-area">
+                <h2 id="country-name">טוען...</h2>
+                <button id="speak-btn" class="speak-btn" aria-label="השמע שם המדינה">🔊</button>
+            </div>
+
+            <div class="flags-grid" id="flags-container">
+                <!-- Flags will be injected here -->
+            </div>
+
+            <div id="message" class="message hidden"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
